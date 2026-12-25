@@ -1,0 +1,13 @@
+{
+  "threshold": 0.46876537799835205,
+  "best_params": {
+    "max_depth": 7,
+    "learning_rate": 0.05902777951728739,
+    "min_child_weight": 4,
+    "subsample": 0.7141915784487018,
+    "colsample_bytree": 0.7216968971838151,
+    "scale_pos_weight": 2.9778463062233476
+  },
+  "best_rounds": 180,
+  "validation_average_precision": 0.3752822380536103
+}

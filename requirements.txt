@@ -5,6 +5,8 @@ matplotlib
 plotly
 seaborn
 scikit-learn
+xgboost>=2.0
+optuna
 pymongo
 from_root
 dill
